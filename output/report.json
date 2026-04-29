@@ -1,0 +1,682 @@
+{
+  "summary": {
+    "quantity_changed": 71,
+    "unchanged": 2,
+    "removed": 2,
+    "added": 5,
+    "data_quality_issues": 5
+  },
+  "quantity_changed": [
+    {
+      "sku": "SKU-001",
+      "product_name": "Widget A",
+      "qty_snapshot_1": 150,
+      "qty_snapshot_2": 145,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-002",
+      "product_name": "Widget B",
+      "qty_snapshot_1": 75,
+      "qty_snapshot_2": 70,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-003",
+      "product_name": "Gadget Pro",
+      "qty_snapshot_1": 200,
+      "qty_snapshot_2": 185,
+      "qty_delta": -15,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-004",
+      "product_name": "Gadget Lite",
+      "qty_snapshot_1": 50,
+      "qty_snapshot_2": 48,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-005",
+      "product_name": "Connector Cable 6ft",
+      "qty_snapshot_1": 500,
+      "qty_snapshot_2": 480,
+      "qty_delta": -20,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-008",
+      "product_name": "Power Supply Unit Pro",
+      "qty_snapshot_1": 45,
+      "qty_snapshot_2": 42,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-009",
+      "product_name": "Mounting Bracket Small",
+      "qty_snapshot_1": 1000,
+      "qty_snapshot_2": 975,
+      "qty_delta": -25,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-010",
+      "product_name": "Mounting Bracket Large",
+      "qty_snapshot_1": 750,
+      "qty_snapshot_2": 720,
+      "qty_delta": -30,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-011",
+      "product_name": "LED Panel 12x12",
+      "qty_snapshot_1": 120,
+      "qty_snapshot_2": 115,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-012",
+      "product_name": "LED Panel 24x24",
+      "qty_snapshot_1": 90,
+      "qty_snapshot_2": 85,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-013",
+      "product_name": "Thermal Paste Tube",
+      "qty_snapshot_1": 2000,
+      "qty_snapshot_2": 1850,
+      "qty_delta": -150,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-014",
+      "product_name": "Cooling Fan 80mm",
+      "qty_snapshot_1": 300,
+      "qty_snapshot_2": 290,
+      "qty_delta": -10,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-015",
+      "product_name": "Cooling Fan 120mm",
+      "qty_snapshot_1": 250,
+      "qty_snapshot_2": 245,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-016",
+      "product_name": "USB Hub 4-Port",
+      "qty_snapshot_1": 180,
+      "qty_snapshot_2": 165,
+      "qty_delta": -15,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-017",
+      "product_name": "USB Hub 7-Port",
+      "qty_snapshot_1": 95,
+      "qty_snapshot_2": 88,
+      "qty_delta": -7,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-018",
+      "product_name": "Ethernet Cable Cat5",
+      "qty_snapshot_1": 800,
+      "qty_snapshot_2": 750,
+      "qty_delta": -50,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-019",
+      "product_name": "Ethernet Cable Cat6",
+      "qty_snapshot_1": 600,
+      "qty_snapshot_2": 580,
+      "qty_delta": -20,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-020",
+      "product_name": "Ethernet Cable Cat6a",
+      "qty_snapshot_1": 400,
+      "qty_snapshot_2": 390,
+      "qty_delta": -10,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-021",
+      "product_name": "HDMI Cable 3ft",
+      "qty_snapshot_1": 450,
+      "qty_snapshot_2": 425,
+      "qty_delta": -25,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-022",
+      "product_name": "HDMI Cable 6ft",
+      "qty_snapshot_1": 380,
+      "qty_snapshot_2": 365,
+      "qty_delta": -15,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-023",
+      "product_name": "HDMI Cable 10ft",
+      "qty_snapshot_1": 220,
+      "qty_snapshot_2": 210,
+      "qty_delta": -10,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-024",
+      "product_name": "DisplayPort Cable",
+      "qty_snapshot_1": 175,
+      "qty_snapshot_2": 170,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-027",
+      "product_name": "Audio Cable 3.5mm",
+      "qty_snapshot_1": 600,
+      "qty_snapshot_2": 575,
+      "qty_delta": -25,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-028",
+      "product_name": "Audio Cable RCA",
+      "qty_snapshot_1": 400,
+      "qty_snapshot_2": 385,
+      "qty_delta": -15,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-029",
+      "product_name": "Optical Audio Cable",
+      "qty_snapshot_1": 150,
+      "qty_snapshot_2": 145,
+      "qty_delta": -5,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-030",
+      "product_name": "Surge Protector 6-Outlet",
+      "qty_snapshot_1": 200,
+      "qty_snapshot_2": 188,
+      "qty_delta": -12,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-031",
+      "product_name": "Surge Protector 12-Outlet",
+      "qty_snapshot_1": 120,
+      "qty_snapshot_2": 112,
+      "qty_delta": -8,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-032",
+      "product_name": "Extension Cord 10ft",
+      "qty_snapshot_1": 300,
+      "qty_snapshot_2": 285,
+      "qty_delta": -15,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-033",
+      "product_name": "Extension Cord 25ft",
+      "qty_snapshot_1": 180,
+      "qty_snapshot_2": 172,
+      "qty_delta": -8,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-034",
+      "product_name": "Power Strip",
+      "qty_snapshot_1": 250,
+      "qty_snapshot_2": 240,
+      "qty_delta": -10,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-035",
+      "product_name": "Cable Ties 100pk",
+      "qty_snapshot_1": 1500,
+      "qty_snapshot_2": 1420,
+      "qty_delta": -80,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-036",
+      "product_name": "Cable Ties 500pk",
+      "qty_snapshot_1": 400,
+      "qty_snapshot_2": 385,
+      "qty_delta": -15,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-037",
+      "product_name": "Velcro Straps 50pk",
+      "qty_snapshot_1": 800,
+      "qty_snapshot_2": 765,
+      "qty_delta": -35,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-038",
+      "product_name": "Label Maker",
+      "qty_snapshot_1": 25,
+      "qty_snapshot_2": 22,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-039",
+      "product_name": "Label Tape",
+      "qty_snapshot_1": 200,
+      "qty_snapshot_2": 185,
+      "qty_delta": -15,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-040",
+      "product_name": "Screwdriver Set",
+      "qty_snapshot_1": 150,
+      "qty_snapshot_2": 142,
+      "qty_delta": -8,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-041",
+      "product_name": "Precision Screwdriver Set",
+      "qty_snapshot_1": 100,
+      "qty_snapshot_2": 95,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-042",
+      "product_name": "Wire Stripper",
+      "qty_snapshot_1": 75,
+      "qty_snapshot_2": 70,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-043",
+      "product_name": "Crimping Tool",
+      "qty_snapshot_1": 60,
+      "qty_snapshot_2": 58,
+      "qty_delta": -2,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-044",
+      "product_name": "Multimeter Basic",
+      "qty_snapshot_1": 40,
+      "qty_snapshot_2": 35,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-045",
+      "product_name": "Multimeter Professional",
+      "qty_snapshot_1": 25,
+      "qty_snapshot_2": 23,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-046",
+      "product_name": "Soldering Iron",
+      "qty_snapshot_1": 35,
+      "qty_snapshot_2": 32,
+      "qty_delta": -3,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-047",
+      "product_name": "Solder Wire",
+      "qty_snapshot_1": 300,
+      "qty_snapshot_2": 280,
+      "qty_delta": -20,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-048",
+      "product_name": "Heat Shrink Tubing",
+      "qty_snapshot_1": 500,
+      "qty_snapshot_2": 475,
+      "qty_delta": -25,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-049",
+      "product_name": "Electrical Tape",
+      "qty_snapshot_1": 800,
+      "qty_snapshot_2": 760,
+      "qty_delta": -40,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-050",
+      "product_name": "Anti-Static Wrist Strap",
+      "qty_snapshot_1": 200,
+      "qty_snapshot_2": 190,
+      "qty_delta": -10,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-051",
+      "product_name": "Anti-Static Mat",
+      "qty_snapshot_1": 50,
+      "qty_snapshot_2": 48,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-052",
+      "product_name": "Compressed Air Can",
+      "qty_snapshot_1": 400,
+      "qty_snapshot_2": 375,
+      "qty_delta": -25,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-053",
+      "product_name": "Isopropyl Alcohol 99%",
+      "qty_snapshot_1": 150,
+      "qty_snapshot_2": 140,
+      "qty_delta": -10,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-054",
+      "product_name": "Microfiber Cloth 10pk",
+      "qty_snapshot_1": 300,
+      "qty_snapshot_2": 285,
+      "qty_delta": -15,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-055",
+      "product_name": "Screen Cleaner",
+      "qty_snapshot_1": 250,
+      "qty_snapshot_2": 235,
+      "qty_delta": -15,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-056",
+      "product_name": "Keyboard Cleaner Gel",
+      "qty_snapshot_1": 180,
+      "qty_snapshot_2": 168,
+      "qty_delta": -12,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-057",
+      "product_name": "Monitor Stand",
+      "qty_snapshot_1": 45,
+      "qty_snapshot_2": 42,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-058",
+      "product_name": "Laptop Stand",
+      "qty_snapshot_1": 60,
+      "qty_snapshot_2": 58,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-059",
+      "product_name": "Tablet Stand",
+      "qty_snapshot_1": 80,
+      "qty_snapshot_2": 75,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-060",
+      "product_name": "Phone Stand",
+      "qty_snapshot_1": 120,
+      "qty_snapshot_2": 115,
+      "qty_delta": -5,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-061",
+      "product_name": "Desk Organizer",
+      "qty_snapshot_1": 90,
+      "qty_snapshot_2": 85,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-062",
+      "product_name": "Cable Management Box",
+      "qty_snapshot_1": 110,
+      "qty_snapshot_2": 105,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-063",
+      "product_name": "Headphone Hook",
+      "qty_snapshot_1": 200,
+      "qty_snapshot_2": 192,
+      "qty_delta": -8,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-064",
+      "product_name": "Webcam Mount",
+      "qty_snapshot_1": 75,
+      "qty_snapshot_2": 72,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-065",
+      "product_name": "Ring Light 10in",
+      "qty_snapshot_1": 40,
+      "qty_snapshot_2": 38,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-066",
+      "product_name": "Ring Light 18in",
+      "qty_snapshot_1": 25,
+      "qty_snapshot_2": 22,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-067",
+      "product_name": "Tripod Small",
+      "qty_snapshot_1": 55,
+      "qty_snapshot_2": 52,
+      "qty_delta": -3,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-068",
+      "product_name": "Tripod Large",
+      "qty_snapshot_1": 35,
+      "qty_snapshot_2": 33,
+      "qty_delta": -2,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-069",
+      "product_name": "Green Screen",
+      "qty_snapshot_1": 20,
+      "qty_snapshot_2": 18,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-070",
+      "product_name": "Backdrop Stand",
+      "qty_snapshot_1": 15,
+      "qty_snapshot_2": 12,
+      "qty_delta": -3,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-071",
+      "product_name": "USB Microphone",
+      "qty_snapshot_1": 30,
+      "qty_snapshot_2": 28,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-072",
+      "product_name": "XLR Microphone",
+      "qty_snapshot_1": 20,
+      "qty_snapshot_2": 18,
+      "qty_delta": -2,
+      "warehouse": "Warehouse A"
+    },
+    {
+      "sku": "SKU-073",
+      "product_name": "Pop Filter",
+      "qty_snapshot_1": 100,
+      "qty_snapshot_2": 95,
+      "qty_delta": -5,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-074",
+      "product_name": "Boom Arm",
+      "qty_snapshot_1": 45,
+      "qty_snapshot_2": 42,
+      "qty_delta": -3,
+      "warehouse": "Warehouse B"
+    },
+    {
+      "sku": "SKU-075",
+      "product_name": "Shock Mount",
+      "qty_snapshot_1": 40,
+      "qty_snapshot_2": 38,
+      "qty_delta": -2,
+      "warehouse": "Warehouse B"
+    }
+  ],
+  "unchanged": [
+    {
+      "sku": "SKU-006",
+      "product_name": "Connector Cable 10ft",
+      "qty_snapshot_1": 350,
+      "qty_snapshot_2": 350,
+      "qty_delta": 0,
+      "warehouse": "Warehouse C"
+    },
+    {
+      "sku": "SKU-007",
+      "product_name": "Power Supply Unit",
+      "qty_snapshot_1": 80,
+      "qty_snapshot_2": 80,
+      "qty_delta": 0,
+      "warehouse": "Warehouse A"
+    }
+  ],
+  "removed": [
+    {
+      "sku": "SKU-025",
+      "product_name": "VGA Cable",
+      "last_known_qty": 50,
+      "warehouse": "Warehouse B",
+      "last_counted": "2024-01-08"
+    },
+    {
+      "sku": "SKU-026",
+      "product_name": "DVI Cable",
+      "last_known_qty": 35,
+      "warehouse": "Warehouse B",
+      "last_counted": "2024-01-08"
+    }
+  ],
+  "added": [
+    {
+      "sku": "SKU-076",
+      "product_name": "Stream Deck Mini",
+      "qty": 15,
+      "warehouse": "Warehouse A",
+      "first_seen": "2024-01-15"
+    },
+    {
+      "sku": "SKU-077",
+      "product_name": "Stream Deck XL",
+      "qty": 8,
+      "warehouse": "Warehouse A",
+      "first_seen": "2024-01-15"
+    },
+    {
+      "sku": "SKU-078",
+      "product_name": "Capture Card",
+      "qty": 12,
+      "warehouse": "Warehouse A",
+      "first_seen": "2024-01-15"
+    },
+    {
+      "sku": "SKU-079",
+      "product_name": "USB-C Hub",
+      "qty": 45,
+      "warehouse": "Warehouse A",
+      "first_seen": "2024-01-15"
+    },
+    {
+      "sku": "SKU-080",
+      "product_name": "Thunderbolt Cable",
+      "qty": 30,
+      "warehouse": "Warehouse A",
+      "first_seen": "2024-01-15"
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "issue": "duplicate_sku",
+      "sku": "SKU-045",
+      "source": "data/snapshot_2.csv",
+      "detail": "SKU 'SKU-045' appears 2 times in data/snapshot_2.csv"
+    },
+    {
+      "issue": "float_quantity",
+      "sku": "SKU-002",
+      "source": "data/snapshot_2.csv",
+      "detail": "Quantity '70.0' is a float, expected integer"
+    },
+    {
+      "issue": "float_quantity",
+      "sku": "SKU-007",
+      "source": "data/snapshot_2.csv",
+      "detail": "Quantity '80.00' is a float, expected integer"
+    },
+    {
+      "issue": "non_standard_date_format",
+      "sku": "SKU-035",
+      "source": "data/snapshot_2.csv",
+      "detail": "Date '01/15/2024' is not ISO format (YYYY-MM-DD), normalized to '2024-01-15'"
+    },
+    {
+      "issue": "name_drift",
+      "sku": "SKU-045",
+      "source": "both snapshots",
+      "detail": "Name changed from 'Multimeter Pro' to 'Multimeter Professional'"
+    }
+  ]
+}
